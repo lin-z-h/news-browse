@@ -1271,6 +1271,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZE1rek9NcnJkQWRES3hvamhIN0NHUUNhSW4zZkN0N2N5TXBtb1AySHlTNXUyUVNJSzE0WFdjeEtObDZ5bkFNYjBiLU1VeW5xWVhqNEZHVlE0UnRBZjg0aWctSWNyeE84WGlpa21Md0dCbFpISkozZXhaTHJsbUdzc3FDUEVKaVIzNERBM24yUGsyQnd4MUVRYUNRT0doOTY2MldqcUhLVmlhV1lVM3BUWXJUX3hpWmNfNUgxaWtPc1dlZFk?oc=5": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQllWNy1KcndjYUJpNFhsQ0Zyc3NYa1J3eGFESUNON0hURjBZamozT3ZmZk41TjU3XzJTS0FHTUNBdXRzc2gxVUNRZUZyWGZ2N0NuZnNUQXpWNi1MNWpwVG5BX25XdmJpWk9XZU90OWN1Z3E3bjkwV19CVTN6RW01dlhKa1BRR2tNRmxScVhTbkV6RXZSRlVvYUlWdlZFcnhYcFJQZmZPN0xycWpHVXlPWEtGbHhSWDZHN21QbGZUdkJ4VzA?oc=5": {
   "archive_url": null,
   "checked_at": "2026-11-28T03:13:47Z",
@@ -7994,6 +8000,24 @@
  "https://news.tvb.com/en/1213554": {
   "archive_url": null,
   "checked_at": "2026-12-24T01:59:57Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://news.tvb.com/en/1213570": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://news.tvb.com/en/1213591": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://news.tvb.com/en/1213612": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -26003,9 +26027,33 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.bloomberg.com/news/articles/2026-12-24/anglo-says-chile-copper-mine-will-be-halted-for-15-more-days": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-24/bangladesh-becomes-latest-customer-of-china-s-j-10-fighter-jet": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-24/boj-s-ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.bloomberg.com/news/articles/2026-12-24/carlsberg-india-set-to-debut-as-liquor-makers-line-up-ipos": {
   "archive_url": null,
   "checked_at": "2026-12-24T01:59:57Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-24/china-stages-maritime-drills-east-of-taiwan-to-show-jurisdiction": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -26015,9 +26063,57 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.bloomberg.com/news/articles/2026-12-24/chinese-tech-powers-jsw-s-ambitions-as-india-s-newest-carmaker": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-24/essilorluxottica-agrees-to-buy-canadian-retailer-new-look-vision": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-24/european-gas-set-for-longest-run-of-weekly-declines-since-2023": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path": {
   "archive_url": null,
   "checked_at": "2026-12-24T01:59:57Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-24/goldman-sachs-to-buy-korea-s-top-navigation-app-for-449-million": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-24/grounded-spicejet-faces-loss-of-all-its-boeing-jets-within-weeks": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-24/imperial-board-minded-to-back-takeover-by-altria-japan-tobacco": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-24/india-eases-foreign-investment-rules-tied-to-china-neighbors": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -26033,9 +26129,39 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.bloomberg.com/news/articles/2026-12-24/malaysia-king-blocks-umno-ministers-from-quitting-anwar-s-cabinet": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.bloomberg.com/news/articles/2026-12-24/new-zealand-pm-says-key-issues-unresolved-in-government-talks": {
   "archive_url": null,
   "checked_at": "2026-12-24T01:59:57Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-24/nissan-credit-outlook-brightens-on-reported-honda-toyota-ties": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-24/south-africa-s-transnet-needs-higher-rail-volumes-to-break-even": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -26045,9 +26171,27 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.bloomberg.com/news/articles/2026-12-24/toyota-car-sales-fall-for-tenth-month-as-china-slump-worsens": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-24/us-plans-45-billion-lng-sales-to-europe-over-13-years-ft-says": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.bloomberg.com/news/articles/2026-12-24/vietjet-plans-to-start-australian-airline-in-first-half-of-2027": {
   "archive_url": null,
   "checked_at": "2026-12-24T01:59:57Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-24/what-could-knock-the-global-economy-off-course-in-2027": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -26624,6 +26768,12 @@
  "https://www.bloomberg.com/news/live-blog/2026-12-23/ftse-100-live-updates-pound-bonds-ai-stocks-bitcoin-what-s-moving-uk-markets-right-now-markets-today": {
   "archive_url": null,
   "checked_at": "2026-12-23T07:56:48Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/live-blog/2026-12-24/ftse-100-live-updates-pound-bonds-oil-prices-ai-stocks-us-china-trade-what-s-moving-uk-markets-right-now-markets-today": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -27716,6 +27866,12 @@
  "https://www.bloomberg.com/news/newsletters/2026-12-23/us-china-trade-truce-and-chips": {
   "archive_url": null,
   "checked_at": "2026-12-23T15:21:20Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/newsletters/2026-12-24/-30-billion-imperial-brands-bid-brings-ftse-100-s-biggest-deal-since-2018-closer": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -35267,6 +35423,72 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.bloomberg.com/news/videos/2026-12-24/bok-relocation-plan-prompts-head-shaving-protest-video": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-24/botswana-s-diamond-dilemma-what-comes-next-video": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-24/can-china-s-comac-become-a-global-aviation-player-video": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-24/can-jsw-become-india-s-next-car-giant-video": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-24/edward-enninful-on-leaving-vogue-and-the-90s": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-24/horizons-middle-east-africa-12-24-2026-video": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-24/india-s-bank-reforms-hinge-on-investor-confidence-video": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-24/nissan-jumps-on-reports-of-honda-merger-talk-video": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-24/the-impact-of-the-ukraine-war-on-european-defense-video": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-24/us-china-trade-truce-faces-chip-export-control-pushback-video": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.bloomberg.com/sessions/2026-11-11/live-q-amp-a-can-you-trust-crypto-right-now": {
   "archive_url": null,
   "checked_at": "2026-11-10T18:56:16Z",
@@ -37103,6 +37325,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.ft.com/content/029555c2-d7b5-4089-91a5-fc80ea736a29?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.ft.com/content/030c23f5-0a5e-46db-85ee-fc7304444635?syn-25a6b1a6=1": {
   "archive_url": null,
   "checked_at": "2026-12-14T01:25:24Z",
@@ -37238,6 +37466,12 @@
  "https://www.ft.com/content/06e2f3a7-f1db-4d9a-bf8d-92e362893a95?syn-25a6b1a6=1": {
   "archive_url": null,
   "checked_at": "2026-11-03T01:58:19Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.ft.com/content/070050c7-27e8-45e6-8ad6-b6c83a28df27?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -38027,6 +38261,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.ft.com/content/1c00fa7b-902c-41c0-909d-eab073dee0aa?syn-25a6b1a6=1": {
   "archive_url": null,
   "checked_at": "2026-11-14T21:41:41Z",
@@ -38068,6 +38308,12 @@
   "checked_at": "2026-11-26T22:39:15Z",
   "status": "challenge",
   "wayback_url": "http://web.archive.org/web/20261126210659/https://www.ft.com/content/1c91974e-8b52-4bd6-a9c3-fb42c1d02cf4?syn-25a6b1a6=1"
+ },
+ "https://www.ft.com/content/1cac8788-b88e-49f4-afcb-f7556a7bf1f6?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
  },
  "https://www.ft.com/content/1cbee3e3-b4cf-4831-bd4e-ac1653c7c7c7?syn-25a6b1a6=1": {
   "archive_url": null,
@@ -38140,6 +38386,12 @@
   "checked_at": "2026-11-18T22:44:06Z",
   "status": "challenge",
   "wayback_url": null
+ },
+ "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": "http://web.archive.org/web/20261224061534/https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1"
  },
  "https://www.ft.com/content/1eb7b2bc-5f50-482b-8d5a-889392d08420?syn-25a6b1a6=1": {
   "archive_url": null,
@@ -38318,6 +38570,12 @@
  "https://www.ft.com/content/23b80ef5-7937-4d0b-bc19-03f0ff35d9ab?syn-25a6b1a6=1": {
   "archive_url": null,
   "checked_at": "2026-12-16T06:49:15Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -38849,6 +39107,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.ft.com/content/2f9714e9-1846-4fd9-a1f8-8742d5795fdf": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.ft.com/content/2fd462dc-a8fe-412e-a05f-226f9d7a0028?syn-25a6b1a6=1": {
   "archive_url": null,
   "checked_at": "2026-11-20T14:25:55Z",
@@ -39263,6 +39527,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": "http://web.archive.org/web/20261224070845/https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5"
+ },
  "https://www.ft.com/content/3a97fa7f-c173-4fe9-ad23-093f27550529?syn-25a6b1a6=1": {
   "archive_url": null,
   "checked_at": "2026-11-26T13:16:12Z",
@@ -39428,6 +39698,12 @@
  "https://www.ft.com/content/3de95597-b594-46be-91ac-170b7220d058?syn-25a6b1a6=1": {
   "archive_url": null,
   "checked_at": "2026-12-04T06:24:58Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.ft.com/content/3e01818c-77a3-499f-b30b-a23d62842be0?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -39694,6 +39970,12 @@
   "checked_at": "2026-11-26T22:39:15Z",
   "status": "challenge",
   "wayback_url": "http://web.archive.org/web/20261126210651/https://www.ft.com/content/450920b9-82b8-4a66-960b-5740aa7f94ae?syn-25a6b1a6=1"
+ },
+ "https://www.ft.com/content/451786a5-da02-4384-aa60-fe2f7ac84bba?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
  },
  "https://www.ft.com/content/45194ea4-4fa7-4c38-a5b2-137eb7402d57?syn-25a6b1a6=1": {
   "archive_url": null,
@@ -40016,6 +40298,12 @@
  "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1": {
   "archive_url": null,
   "checked_at": "2026-12-03T05:42:12Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -40412,6 +40700,12 @@
  "https://www.ft.com/content/548804b5-855f-44b4-8910-da0d30b2d672?syn-25a6b1a6=1": {
   "archive_url": null,
   "checked_at": "2026-12-18T07:24:03Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -41783,6 +42077,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.ft.com/content/77325e2e-033b-458b-ad79-7ecd30fbbc9c?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.ft.com/content/7756351f-c5f3-4e63-a96e-7c7d098ed30e?syn-25a6b1a6=1": {
   "archive_url": null,
   "checked_at": "2026-12-05T00:17:00Z",
@@ -42605,6 +42905,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.ft.com/content/8a4c8c75-318d-418b-99e5-7bea57f635ce?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.ft.com/content/8a8d973e-e476-4578-80a9-26e9c6e5f912?syn-25a6b1a6=1": {
   "archive_url": null,
   "checked_at": "2026-11-28T03:13:47Z",
@@ -43013,6 +43319,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.ft.com/content/9535b748-e41b-4100-b731-3aee2c706c10": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.ft.com/content/957b24d6-8271-445c-be50-5189c65182af?syn-25a6b1a6=1": {
   "archive_url": null,
   "checked_at": "2026-12-08T12:27:06Z",
@@ -43409,6 +43721,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.ft.com/content/a00556b0-cac7-488b-b8f0-6cf3bbaa1766": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.ft.com/content/a025b30b-49d4-401d-928b-99ee12a9ea49": {
   "archive_url": null,
   "checked_at": "2026-12-23T15:21:20Z",
@@ -43454,6 +43772,12 @@
  "https://www.ft.com/content/a17489a4-71d2-493a-9ef6-20eb57b8bd5a?syn-25a6b1a6=1": {
   "archive_url": null,
   "checked_at": "2026-11-01T06:40:17Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.ft.com/content/a181e32e-45a1-44bc-879e-3fe273dd0007?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -43508,6 +43832,12 @@
  "https://www.ft.com/content/a2b10ee3-216f-4b1c-b70b-356039893890?syn-25a6b1a6=1": {
   "archive_url": null,
   "checked_at": "2026-12-16T06:49:15Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.ft.com/content/a3404d6e-10f3-4eac-8058-de79986a183e?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -43613,6 +43943,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1": {
   "archive_url": null,
   "checked_at": "2026-12-23T15:21:20Z",
@@ -43690,6 +44026,12 @@
   "checked_at": "2026-10-31T13:01:24Z",
   "status": "challenge",
   "wayback_url": null
+ },
+ "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": "http://web.archive.org/web/20261224070948/https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1"
  },
  "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1": {
   "archive_url": null,
@@ -44351,6 +44693,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.ft.com/content/ba0c50e4-a97d-4cf5-b40d-fd802d04d9ca": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.ft.com/content/bafa0748-8762-4810-8441-bbf32ccbe4dc": {
   "archive_url": null,
   "checked_at": "2026-11-28T08:43:02Z",
@@ -44486,6 +44834,12 @@
  "https://www.ft.com/content/bdbeeeff-d7d9-4062-bf9f-b37f180485d5?syn-25a6b1a6=1": {
   "archive_url": null,
   "checked_at": "2026-11-25T10:34:25Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.ft.com/content/bdc1bfa0-a6a6-4b36-85f9-d816184e75cb?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -45383,6 +45737,12 @@
   "status": "challenge",
   "wayback_url": "http://web.archive.org/web/20260826043107/https://www.ft.com/content/d607db45-057e-4ace-9761-ab865feb8666?syn-25a6b1a6=1"
  },
+ "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.ft.com/content/d65da83d-afec-4f32-8e25-65a8a566d649?syn-25a6b1a6=1": {
   "archive_url": null,
   "checked_at": "2026-11-28T14:36:04Z",
@@ -45532,6 +45892,12 @@
   "checked_at": "2026-11-14T21:41:41Z",
   "status": "challenge",
   "wayback_url": null
+ },
+ "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": "http://web.archive.org/web/20261224070924/https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1"
  },
  "https://www.ft.com/content/dc6474f0-0b12-439d-9c90-818731bfcc63": {
   "archive_url": null,
@@ -45761,6 +46127,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.ft.com/content/e37611e0-16ec-4afe-8c3c-d532fcb3b45a?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.ft.com/content/e3b70af7-dfb5-4afd-8b62-f88d7da2077f?syn-25a6b1a6=1": {
   "archive_url": null,
   "checked_at": "2026-11-12T04:25:54Z",
@@ -45836,6 +46208,12 @@
  "https://www.ft.com/content/e4c46beb-b0bc-4d4b-afab-5682eddc8ed0?syn-25a6b1a6=1": {
   "archive_url": null,
   "checked_at": "2026-11-18T04:46:50Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.ft.com/content/e4eafd46-f367-4f7a-a854-5c14efe076b7?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -46148,6 +46526,12 @@
  "https://www.ft.com/content/eb962b8c-4aff-4a61-b6ba-38376061ff4d?syn-25a6b1a6=1": {
   "archive_url": null,
   "checked_at": "2026-12-23T07:56:48Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.ft.com/content/ebb771af-1c4e-44e7-b165-633d298b05dd?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -46895,6 +47279,12 @@
   "status": "challenge",
   "wayback_url": "http://web.archive.org/web/20261204053759/https://www.ft.com/content/fb9bc002-1ad3-447d-9eea-9693820178b0?syn-25a6b1a6=1"
  },
+ "https://www.ft.com/content/fb9c3bdf-5310-4535-89e4-04561f4ed188?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.ft.com/content/fc3f06dc-8c0b-472b-af3a-88be949a088c": {
   "archive_url": null,
   "checked_at": "2026-12-06T18:20:06Z",
@@ -46942,6 +47332,12 @@
   "checked_at": "2026-12-03T05:42:12Z",
   "status": "challenge",
   "wayback_url": null
+ },
+ "https://www.ft.com/content/fd7ce2be-d82f-4cf4-8257-104afb831021?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": "http://web.archive.org/web/20261224070907/https://www.ft.com/content/fd7ce2be-d82f-4cf4-8257-104afb831021?syn-25a6b1a6=1"
  },
  "https://www.ft.com/content/fd84ca93-e6e5-43a5-b348-e0aaa98b0122?syn-25a6b1a6=1": {
   "archive_url": null,
@@ -47150,6 +47546,12 @@
  "https://www.ft.com/video/06206392-4100-4aa2-86e7-e38e4ceb9138?syn-25a6b1a6=1": {
   "archive_url": null,
   "checked_at": "2026-11-22T22:52:56Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.ft.com/video/8292ff92-5ed6-4f0d-8a86-1b91a4e5c805?syn-25a6b1a6=1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -58985,6 +59387,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.nytimes.com/2026/12/23/us/clint-eastwood-carmel-california.html": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.nytimes.com/2026/12/23/us/police-physical-force-houston-schools.html": {
   "archive_url": null,
   "checked_at": "2026-12-23T15:21:20Z",
@@ -59120,6 +59528,18 @@
  "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html": {
   "archive_url": null,
   "checked_at": "2026-12-23T15:21:20Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.nytimes.com/2026/12/24/opinion/apple-crumble-sandwich-christmas-britain-food.html": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.nytimes.com/2026/12/24/opinion/israel-eisenkot-democracy.html": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -60323,6 +60743,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.reuters.com/business/energy/oil-prices-edge-higher-houthi-attacks-riyadh-raise-supply-concerns-2026-11-20/": {
   "archive_url": null,
   "checked_at": "2026-11-20T04:27:52Z",
@@ -60572,6 +60998,12 @@
  "https://www.reuters.com/business/energy/us-iran-war-triggers-profound-shift-energy-markets-iea-chief-tells-ft-2026-12-23/": {
   "archive_url": null,
   "checked_at": "2026-12-23T15:21:20Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.reuters.com/business/energy/us-plans-45-billion-lng-sales-europe-over-next-13-years-ft-reports-2026-12-24/": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -61781,6 +62213,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.reuters.com/business/openai-scientist-proposes-industry-ai-limits-tied-model-intelligence-metric-2026-11-22/": {
   "archive_url": null,
   "checked_at": "2026-11-23T04:08:03Z",
@@ -61892,6 +62330,12 @@
  "https://www.reuters.com/business/retail-consumer/global-fashion-brands-shift-orders-bangladesh-india-amid-unrest-2026-11-27/": {
   "archive_url": null,
   "checked_at": "2026-11-28T05:03:24Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.reuters.com/business/retail-consumer/how-chinas-dreame-went-2-billion-state-pledges-bailout-2026-12-24/": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -63113,6 +63557,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.reuters.com/legal/litigation/data-breach-south-korean-power-corp-leads-leak-classified-military-documents-2026-12-24/": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.reuters.com/legal/litigation/deutsche-boerse-wins-eu-antitrust-approval-allfunds-acquisition-2026-11-27/": {
   "archive_url": null,
   "checked_at": "2026-11-28T08:43:02Z",
@@ -63653,9 +64103,21 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.reuters.com/lifestyle/ukraine-premieres-christmas-eve-ballet-theater-hit-by-russian-drone-2026-12-23/": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.reuters.com/live/live-trump-proposes-raising-tariffs-china-india-other-major-trading-partners-2026-11-25/": {
   "archive_url": null,
   "checked_at": "2026-11-25T20:43:39Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.reuters.com/markets/asia/boj-chief-highlights-ai-key-factor-affecting-rate-hike-pace-timing-2026-12-24/": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -63674,6 +64136,12 @@
  "https://www.reuters.com/markets/asia/chinese-industrial-profit-rises-16-january-october-2026-11-27/": {
   "archive_url": null,
   "checked_at": "2026-11-28T03:13:47Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.reuters.com/markets/asia/fortescue-concludes-iron-ore-contract-talks-with-china-maintains-2027-guidance-2026-12-23/": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -64577,6 +65045,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.reuters.com/technology/japan-moving-new-phase-digital-finance-boj-executive-says-2026-12-24/": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.reuters.com/technology/meta-bringing-ai-token-budgets-january-rein-costs-information-reports-2026-12-16/": {
   "archive_url": null,
   "checked_at": "2026-12-17T01:09:00Z",
@@ -64670,6 +65144,12 @@
  "https://www.reuters.com/technology/sap-flags-security-incident-says-no-evidence-unauthorized-access-customer-data-2026-11-27/": {
   "archive_url": null,
   "checked_at": "2026-11-28T03:13:47Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -65801,6 +66281,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.reuters.com/world/china/china-launches-maritime-enforcement-east-taiwan-2026-12-24/": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.reuters.com/world/china/china-says-it-used-water-cannon-against-philippine-vessel-south-china-sea-2026-12-05/": {
   "archive_url": null,
   "checked_at": "2026-12-06T01:18:37Z",
@@ -66017,6 +66503,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-24/": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-11-10/": {
   "archive_url": null,
   "checked_at": "2026-11-10T03:51:09Z",
@@ -66119,6 +66611,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.reuters.com/world/china/japan-defends-bold-pivot-drones-navy-shrinks-2026-12-24/": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.reuters.com/world/china/japans-biggest-postwar-military-buildup-reaches-factories-homes-2026-12-18/": {
   "archive_url": null,
   "checked_at": "2026-12-21T00:47:31Z",
@@ -66164,6 +66662,12 @@
  "https://www.reuters.com/world/china/new-yalta-trump-putin-push-meeting-that-xi-is-wary-hosting-2026-11-14/": {
   "archive_url": null,
   "checked_at": "2026-11-15T08:29:09Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.reuters.com/world/china/nissan-shares-surge-most-2-years-reports-toyota-tie-up-talks-2026-12-24/": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -66823,7 +67327,7 @@
  },
  "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/": {
   "archive_url": null,
-  "checked_at": "2026-12-23T15:21:20Z",
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -66980,6 +67484,12 @@
  "https://www.reuters.com/world/europe/two-danes-suspected-being-hired-by-russia-kill-us-ukrainian-rapper-2026-11-20/": {
   "archive_url": null,
   "checked_at": "2026-11-20T22:24:09Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.reuters.com/world/europe/two-dead-ukrainian-drone-strikes-russia-governors-say-2026-12-24/": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -67301,6 +67811,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.reuters.com/world/india/danish-brewer-carlsbergs-india-unit-lists-20-premium-after-396-million-ipo-2026-12-24/": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.reuters.com/world/india/drinks-giants-resist-indian-demands-reveal-scotch-secrets-labels-2026-12-18/": {
   "archive_url": null,
   "checked_at": "2026-12-19T20:44:57Z",
@@ -67364,6 +67880,12 @@
  "https://www.reuters.com/world/india/gold-hovers-near-over-one-year-low-firm-dollar-fed-hike-bets-weigh-2026-11-17/": {
   "archive_url": null,
   "checked_at": "2026-11-17T05:18:14Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.reuters.com/world/india/gold-lacklustre-sticky-inflation-reinforces-fed-rate-hike-bets-2026-12-24/": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -67472,6 +67994,12 @@
  "https://www.reuters.com/world/india/indian-authorities-tighten-security-ahead-big-opposition-march-delhi-2026-11-01/": {
   "archive_url": null,
   "checked_at": "2026-11-01T07:35:50Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.reuters.com/world/india/indian-shares-may-open-lower-us-inflation-data-reinforces-fed-rate-hike-bets-2026-12-24/": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -67724,6 +68252,12 @@
  "https://www.reuters.com/world/middle-east/attack-sanaa-kills-17-houthis-saudi-backed-yemeni-government-trade-blame-2026-12-22/": {
   "archive_url": null,
   "checked_at": "2026-12-22T20:03:34Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.reuters.com/world/middle-east/bahrain-says-threat-has-passed-after-issuing-security-alert-2026-12-24/": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -68300,6 +68834,12 @@
  "https://www.reuters.com/world/middle-east/saudi-arabia-says-it-destroyed-ballistic-missile-launched-by-yemens-houthis-2026-12-04/": {
   "archive_url": null,
   "checked_at": "2026-12-05T18:29:14Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.reuters.com/world/middle-east/saudi-led-coalition-intercepts-houthi-missile-group-claims-attacks-kingdom-2026-12-24/": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -70799,6 +71339,18 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.scmp.com/business/china-business/article/3379204/tencent-leads-hong-kongs-us19-billion-buy-backs-year-share-prices-slump": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.scmp.com/business/china-business/article/3379223/pure-evs-cross-50-milestone-battery-tech-drives-electrification-chinas-roads": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.scmp.com/business/china-evs/article/3374044/chinas-cutthroat-car-market-southeast-asias-electric-vehicle-boom-7-ev-reads": {
   "archive_url": null,
   "checked_at": "2026-11-11T08:29:13Z",
@@ -70856,6 +71408,12 @@
  "https://www.scmp.com/business/china-evs/article/3379087/ex-volkswagen-ceos-warning-nio-xpeng-and-li-auto-move-calm-fears-7-ev-reads": {
   "archive_url": null,
   "checked_at": "2026-12-23T07:56:48Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.scmp.com/business/china-evs/article/3379234/xiaomi-invests-nearly-us100-million-calb-chinas-ev-battery-makers-challenge-catl": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -71276,6 +71834,12 @@
  "https://www.scmp.com/economy/article/3378827/chinas-rare-earth-exports-diverge-amid-icy-japan-relations-talks-us-eu": {
   "archive_url": null,
   "checked_at": "2026-12-21T07:58:16Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.scmp.com/economy/article/3379213/china-confirms-6-month-us-trade-truce-extension-despite-tensions-over-chip-bill": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -71741,6 +72305,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.scmp.com/economy/china-economy/article/3379202/effort-woo-super-individuals-shanghai-offers-token-credits-solo-ai-founders": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": "http://web.archive.org/web/20261224050922/https://www.scmp.com/economy/china-economy/article/3379202/effort-woo-super-individuals-shanghai-offers-token-credits-solo-ai-founders"
+ },
  "https://www.scmp.com/economy/economic-indicators/article/3373871/chinas-imports-outpace-exports-october-beijing-seeks-address-imbalance": {
   "archive_url": null,
   "checked_at": "2026-11-10T03:51:09Z",
@@ -72011,6 +72581,18 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.scmp.com/lifestyle/100-top-tables/article/3379072/how-top-hotels-hong-kong-macau-and-vietnam-prepare-christmas": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.scmp.com/lifestyle/100-top-tables/article/3379200/how-dohas-chinese-dining-evolved-neighbourhood-staples-michelin-backed-fine-dining": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.scmp.com/lifestyle/article/3377101/jacky-liang-murder-shows-model-minority-myth-has-done-nothing-fuel-us-anti-asian-hate": {
   "archive_url": null,
   "checked_at": "2026-12-07T10:35:38Z",
@@ -72020,6 +72602,12 @@
  "https://www.scmp.com/lifestyle/article/3378436/tcms-transformative-power-how-thank-tai-sui-7-lifestyle-highlights": {
   "archive_url": null,
   "checked_at": "2026-12-17T07:49:42Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.scmp.com/lifestyle/article/3379183/year-fire-goat-vietnams-contender-bali-and-phuket-7-lifestyle-highlights": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -72140,6 +72728,12 @@
  "https://www.scmp.com/lifestyle/arts/article/3378800/photos-changing-china-hong-kong-photographer-alfred-ko-his-40-year-journey": {
   "archive_url": null,
   "checked_at": "2026-12-21T23:50:59Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.scmp.com/lifestyle/arts/article/3379231/5-best-things-do-hong-kong-holiday-weekend-december-25-27": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -72563,6 +73157,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.scmp.com/lifestyle/food-drink/article/3379197/6-best-dishes-hong-kong-2026-fusion-dim-sum-fujian-flavour": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.scmp.com/lifestyle/food-drink/series/3374526/fads-feasts-and-facts-how-hong-kong-eats-health": {
   "archive_url": null,
   "checked_at": "2026-11-16T03:17:55Z",
@@ -72734,6 +73334,12 @@
  "https://www.scmp.com/lifestyle/homes/article/3378170/2400-sq-ft-hong-kong-town-house-renovation-brings-light-and-life-family-home": {
   "archive_url": null,
   "checked_at": "2026-12-17T01:09:00Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.scmp.com/lifestyle/homes/article/3378982/traditional-thai-design-gets-modern-twist-1600-sq-ft-house-beats-heat": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -74387,6 +74993,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.scmp.com/news/asia/southeast-asia/article/3379211/philippines-doubles-down-sabah-claim-after-7-filipinos-jailed-malaysia": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": "http://web.archive.org/web/20261224065549/https://www.scmp.com/news/asia/southeast-asia/article/3379211/philippines-doubles-down-sabah-claim-after-7-filipinos-jailed-malaysia"
+ },
  "https://www.scmp.com/news/china/article/3372950/chinas-fifth-plenum-everything-you-need-know-war-corruption-promotions": {
   "archive_url": null,
   "checked_at": "2026-11-02T08:33:26Z",
@@ -75395,6 +76007,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.scmp.com/news/china/diplomacy/article/3379240/beijing-launches-maritime-operation-east-taiwan-over-japan-philippines-boundary-talks": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.scmp.com/news/china/military/article/3372829/beijings-2027-military-milestone-now-us-readiness-deadline-over-taiwan": {
   "archive_url": null,
   "checked_at": "2026-10-31T13:01:24Z",
@@ -75764,6 +76382,12 @@
  "https://www.scmp.com/news/china/military/article/3379145/chinese-soldier-demoted-and-discharged-sharing-military-photos-social-media": {
   "archive_url": null,
   "checked_at": "2026-12-23T15:21:20Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.scmp.com/news/china/military/article/3379248/bangladesh-buy-j-10ce-fighters-boost-chinese-military-aircraft-exports": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -76181,6 +76805,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.scmp.com/news/china/politics/article/3379195/secondary-explosions-risk-after-least-2-killed-chemical-plant-blast-shanxi-china": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": "http://web.archive.org/web/20261224080419/https://www.scmp.com/news/china/politics/article/3379195/secondary-explosions-risk-after-least-2-killed-chemical-plant-blast-shanxi-china"
+ },
  "https://www.scmp.com/news/china/science/article/3372510/ai-could-turn-chinas-social-credit-system-surveillance-tool-government-funded-study": {
   "archive_url": null,
   "checked_at": "2026-10-31T13:01:24Z",
@@ -76547,6 +77177,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.scmp.com/news/china/science/article/3379199/china-launches-one-earths-brightest-lights-trillion-times-brighter-sun": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.scmp.com/news/hong-kong/article/3372863/3-hong-kong-chinese-language-newspapers-raise-retail-prices-hk3": {
   "archive_url": null,
   "checked_at": "2026-11-01T07:35:50Z",
@@ -76754,6 +77390,12 @@
  "https://www.scmp.com/news/hong-kong/education/article/3378832/mainland-applicants-cry-foul-over-hkus-last-minute-online-admission-test": {
   "archive_url": null,
   "checked_at": "2026-12-21T07:58:16Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.scmp.com/news/hong-kong/education/article/3379206/cityus-school-continuing-and-professional-education-close-january-1": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -77303,6 +77945,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379216/ocean-park-reopens-observation-tower-after-no-mechanical-or-operational-issues-found": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.scmp.com/news/hong-kong/law-and-crime/article/3372866/ex-japanese-adult-film-actress-intensive-care-after-alleged-drugging-hong-kong": {
   "archive_url": null,
   "checked_at": "2026-11-01T06:40:17Z",
@@ -77828,6 +78476,18 @@
  "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379169/skull-and-bones-found-hong-kong-manhole-believed-be-man-missing-2024": {
   "archive_url": null,
   "checked_at": "2026-12-23T15:21:20Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379236/data-breach-logistics-firm-serving-ikea-led-scams-over-16000-customers-affected": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": "http://web.archive.org/web/20261224080113/https://www.scmp.com/news/hong-kong/law-and-crime/article/3379236/data-breach-logistics-firm-serving-ikea-led-scams-over-16000-customers-affected"
+ },
+ "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379241/hong-kong-customs-seizes-hk23-million-illegal-weight-loss-jabs-arrests-7": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -78629,6 +79289,30 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.scmp.com/news/hong-kong/society/article/3379188/airport-authority-sacks-contractor-who-used-travellers-email-addresses-rig-survey": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": "http://web.archive.org/web/20261224042309/https://www.scmp.com/news/hong-kong/society/article/3379188/airport-authority-sacks-contractor-who-used-travellers-email-addresses-rig-survey"
+ },
+ "https://www.scmp.com/news/hong-kong/society/article/3379220/chilly-weekend-after-christmas-expected-hong-kong": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.scmp.com/news/hong-kong/society/article/3379222/hong-kong-jockey-club-takes-2-horses-exceptional-basis-after-riding-school-closes": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.scmp.com/news/hong-kong/society/article/3379230/christmas-best-time-hong-kong-visitors-revel-citys-festive-vibes": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.scmp.com/news/hong-kong/society/series/3375359/tai-po-fire-1-year": {
   "archive_url": null,
   "checked_at": "2026-11-22T08:55:10Z",
@@ -78796,6 +79480,12 @@
   "checked_at": "2026-12-20T17:59:31Z",
   "status": "challenge",
   "wayback_url": null
+ },
+ "https://www.scmp.com/news/hong-kong/transport/article/3379203/delta-air-lines-flight-los-angeles-experiences-overheated-brake-hong-kong-airport": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": "http://web.archive.org/web/20261224041602/https://www.scmp.com/news/hong-kong/transport/article/3379203/delta-air-lines-flight-los-angeles-experiences-overheated-brake-hong-kong-airport"
  },
  "https://www.scmp.com/news/people-culture/china-personalities/article/3372882/97-chinas-first-female-conductor-still-performs-public-wowing-audiences": {
   "archive_url": null,
@@ -79061,6 +79751,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.scmp.com/news/people-culture/trending-china/article/3377461/mans-undying-love-his-wife-overnight-ice-rink-chinas-viral-stories-2026": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.scmp.com/news/people-culture/trending-china/article/3377503/pair-shell-babies-china-go-viral-after-rare-intact-amniotic-sac-c-section-births": {
   "archive_url": null,
   "checked_at": "2026-12-10T04:44:01Z",
@@ -79124,6 +79820,12 @@
  "https://www.scmp.com/news/people-culture/trending-china/article/3379058/china-exam-proctors-slammed-cutting-candidates-eyelashes-arts-entrance-exam": {
   "archive_url": null,
   "checked_at": "2026-12-23T07:56:48Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.scmp.com/news/people-culture/trending-china/article/3379198/chinese-student-saves-collapsed-classmate-using-cpr-learned-doctor-parents": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -79565,6 +80267,12 @@
   "status": "challenge",
   "wayback_url": "http://web.archive.org/web/20261223195815/https://www.scmp.com/news/world/americas/article/3379175/brazil-police-say-they-foiled-attack-plot-lulas-swearing"
  },
+ "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.scmp.com/news/world/article/3373731/chinas-torpedo-tech-defects-hong-kong-mtr-station-5-weekend-reads-you-missed": {
   "archive_url": null,
   "checked_at": "2026-11-09T08:44:55Z",
@@ -79634,6 +80342,12 @@
  "https://www.scmp.com/news/world/article/3378936/un-security-council-picks-caretaker-leader-guterres-successor-search-stalls": {
   "archive_url": null,
   "checked_at": "2026-12-22T04:27:04Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.scmp.com/news/world/article/3379186/catherine-pollard-sworn-interim-un-chief-amid-deadlock": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -82379,6 +83093,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.scmp.com/opinion/letters/article/3379070/mental-health-insurance-must-enable-hongkongers-seek-timely-care": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.scmp.com/opinion/world-opinion/article/3372415/si-future-ai-just-not-way-trump-thinks": {
   "archive_url": null,
   "checked_at": "2026-10-31T13:01:24Z",
@@ -83435,6 +84155,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.scmp.com/sport/golf/article/3379214/tiger-woods-plans-use-one-time-money-list-exemption-play-more-events-2027-tour": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": "http://web.archive.org/web/20261224075653/https://www.scmp.com/sport/golf/article/3379214/tiger-woods-plans-use-one-time-money-list-exemption-play-more-events-2027-tour"
+ },
  "https://www.scmp.com/sport/hong-kong/article/3372838/hong-kong-open-eala-collision-course-sun-williams-drawn-against-stoiana": {
   "archive_url": null,
   "checked_at": "2026-10-31T13:01:24Z",
@@ -84113,6 +84839,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.scmp.com/sport/racing/article/3379208/luke-ferraris-ready-crack-south-african-title-he-bids-farewell-hong-kong": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.scmp.com/sport/rugby/article/3377025/cancer-survivor-mccullough-viewing-hong-kongs-rugby-world-cup-chance-through-new-lens": {
   "archive_url": null,
   "checked_at": "2026-12-07T01:30:33Z",
@@ -84623,6 +85355,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.scmp.com/tech/tech-trends/series/3375265/chinas-ai-watchdogs": {
   "archive_url": null,
   "checked_at": "2026-11-20T14:25:55Z",
@@ -84742,6 +85480,12 @@
   "checked_at": "2026-12-21T17:28:56Z",
   "status": "challenge",
   "wayback_url": null
+ },
+ "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": "http://web.archive.org/web/20261224081026/https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping"
  },
  "https://www.scmp.com/weather/article/3378587/hong-kong-temperature-plunge-10-degrees-monday-cold-front-hits": {
   "archive_url": null,
@@ -84989,6 +85733,18 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.scmp.com/week-asia/economics/article/3379152/malaysias-economy-grew-55-cent-why-are-families-budgeting-week-week": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": "http://web.archive.org/web/20261224041655/https://www.scmp.com/week-asia/economics/article/3379152/malaysias-economy-grew-55-cent-why-are-families-budgeting-week-week"
+ },
+ "https://www.scmp.com/week-asia/economics/article/3379187/no-sambal-no-life-indonesias-eateries-face-heat-soaring-chilli-prices": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.scmp.com/week-asia/health-environment/article/3372751/hate-paper-straws-asias-new-alternatives-are-another-eco-trap": {
   "archive_url": null,
   "checked_at": "2026-11-01T06:40:17Z",
@@ -85088,6 +85844,12 @@
  "https://www.scmp.com/week-asia/health-environment/article/3378629/southeast-asias-haze-isnt-inevitable-so-why-wont-it-end": {
   "archive_url": null,
   "checked_at": "2026-12-19T00:55:44Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.scmp.com/week-asia/health-environment/article/3379189/choking-haze-deadly-floods-and-failed-talks-how-2026-pushed-asia-brink": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -85474,6 +86236,18 @@
   "checked_at": "2026-12-23T07:56:48Z",
   "status": "challenge",
   "wayback_url": "http://web.archive.org/web/20261223041955/https://www.scmp.com/week-asia/people/article/3379028/5am-meetings-20-hour-days-indonesia-debates-new-vps-work-schedule"
+ },
+ "https://www.scmp.com/week-asia/people/article/3379235/south-koreas-sk-chairman-pay-ex-wife-us706-million-divorce-century": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.scmp.com/week-asia/people/article/3379250/my-reward-thai-police-arrest-charity-influencer-over-fraud-fund-misuse": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
  },
  "https://www.scmp.com/week-asia/politics/article/3372864/trumps-next-iran-move-strikes-loom-after-netanyahus-win-and-us-midterms": {
   "archive_url": null,
@@ -85946,6 +86720,12 @@
  "https://www.scmp.com/week-asia/politics/article/3379160/can-prabowo-curb-indonesias-subsidy-bill-without-risking-pre-ramadan-backlash": {
   "archive_url": null,
   "checked_at": "2026-12-24T01:59:57Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.scmp.com/week-asia/politics/article/3379196/malaysias-king-orders-resigned-umno-ministers-stay-anwars-government": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -97649,6 +98429,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.washingtonpost.com/politics/2026/12/23/house-democrats-tap-high-powered-lawyer-brink-trump-probes/": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": "http://web.archive.org/web/20261223225528/https://www.washingtonpost.com/politics/2026/12/23/house-democrats-tap-high-powered-lawyer-brink-trump-probes/"
+ },
  "https://www.washingtonpost.com/politics/2026/12/23/trump-administration-extends-china-trade-truce/": {
   "archive_url": null,
   "checked_at": "2026-12-24T01:59:57Z",
@@ -97658,6 +98444,12 @@
  "https://www.washingtonpost.com/politics/2026/12/23/trump-signs-farm-bill-adds-his-own-policy-aimed-rooting-out-fraud/": {
   "archive_url": null,
   "checked_at": "2026-12-24T01:59:57Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.washingtonpost.com/politics/2026/12/23/trump-wins-challenge-his-planned-presidential-library-miami/": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -101357,6 +102149,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.wsj.com/business/airlines/airline-safety-private-jet-charter-7d0cb711": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.wsj.com/business/airlines/blue-goo-flight-school-plane-crash-c458f272": {
   "archive_url": null,
   "checked_at": "2026-12-01T07:57:01Z",
@@ -102470,6 +103268,12 @@
  "https://www.wsj.com/business/media/60-minutes-tries-to-move-past-months-of-turmoil-50247817": {
   "archive_url": null,
   "checked_at": "2026-11-25T20:43:39Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -104063,6 +104867,12 @@
   "status": "original",
   "wayback_url": null
  },
+ "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.wsj.com/finance/commodities-futures/oil-prices-continue-to-fall-as-global-supply-surplus-weighs-7b54e93b": {
   "archive_url": null,
   "checked_at": "2026-11-17T23:12:15Z",
@@ -104876,6 +105686,12 @@
  "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-improved-sentiment-toward-artificial-intelligence-1c3b1afd": {
   "archive_url": null,
   "checked_at": "2026-12-21T07:58:16Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -107345,6 +108161,12 @@
   "status": "challenge",
   "wayback_url": "http://web.archive.org/web/20261219015124/https://www.wsj.com/politics/national-security/trump-cuba-marines-guantanamo-948ffdcd"
  },
+ "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": "http://web.archive.org/web/20261224032909/https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f"
+ },
  "https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94": {
   "archive_url": null,
   "checked_at": "2026-12-07T01:30:33Z",
@@ -108962,6 +109784,12 @@
  "https://www.wsj.com/tech/ai/secular-solstice-ai-anthropic-openai-38ea7398": {
   "archive_url": null,
   "checked_at": "2026-12-21T00:47:31Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
+ "https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
   "status": "challenge",
   "wayback_url": null
  },
@@ -111311,6 +112139,12 @@
   "status": "challenge",
   "wayback_url": null
  },
+ "https://www.zaobao.com.sg/en/news/singapore/redants-trust-keeps-singapores-reputation-shining": {
+  "archive_url": null,
+  "checked_at": "2026-12-24T08:19:53Z",
+  "status": "challenge",
+  "wayback_url": null
+ },
  "https://www.zaobao.com.sg/en/news/singapore/rena-lees-election-icj-judge-underscores-international-trust-singapore": {
   "archive_url": null,
   "checked_at": "2026-11-07T11:59:20Z",
@@ -112163,6 +112997,22 @@
  },
  "img:https://news.tvb.com/en/1213559": {
   "checked_at": "2026-12-24T01:59:57Z",
+  "image": null
+ },
+ "img:https://news.tvb.com/en/1213625": {
+  "checked_at": "2026-12-24T08:19:53Z",
+  "image": null
+ },
+ "img:https://news.tvb.com/en/1213636": {
+  "checked_at": "2026-12-24T08:19:53Z",
+  "image": null
+ },
+ "img:https://news.tvb.com/en/1213640": {
+  "checked_at": "2026-12-24T08:19:53Z",
+  "image": null
+ },
+ "img:https://news.tvb.com/en/1213641": {
+  "checked_at": "2026-12-24T08:19:53Z",
   "image": null
  },
  "img:https://time.com/article/2026/11/07/silver-linings-in-an-aging-world/": {
@@ -116621,6 +117471,14 @@
   "checked_at": "2026-12-23T07:56:48Z",
   "image": null
  },
+ "img:https://www.bloomberg.com/news/articles/2026-12-24/anglo-says-chile-copper-mine-will-be-halted-for-15-more-days": {
+  "checked_at": "2026-12-24T08:19:53Z",
+  "image": null
+ },
+ "img:https://www.bloomberg.com/news/articles/2026-12-24/bangladesh-becomes-latest-customer-of-china-s-j-10-fighter-jet": {
+  "checked_at": "2026-12-24T08:19:53Z",
+  "image": null
+ },
  "img:https://www.bloomberg.com/news/articles/2026-12-24/carlsberg-india-set-to-debut-as-liquor-makers-line-up-ipos": {
   "checked_at": "2026-12-24T01:59:57Z",
   "image": null
@@ -116629,8 +117487,32 @@
   "checked_at": "2026-12-24T01:59:57Z",
   "image": null
  },
+ "img:https://www.bloomberg.com/news/articles/2026-12-24/essilorluxottica-agrees-to-buy-canadian-retailer-new-look-vision": {
+  "checked_at": "2026-12-24T08:19:53Z",
+  "image": null
+ },
+ "img:https://www.bloomberg.com/news/articles/2026-12-24/european-gas-set-for-longest-run-of-weekly-declines-since-2023": {
+  "checked_at": "2026-12-24T08:19:53Z",
+  "image": null
+ },
  "img:https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path": {
   "checked_at": "2026-12-24T01:59:57Z",
+  "image": null
+ },
+ "img:https://www.bloomberg.com/news/articles/2026-12-24/goldman-sachs-to-buy-korea-s-top-navigation-app-for-449-million": {
+  "checked_at": "2026-12-24T08:19:53Z",
+  "image": null
+ },
+ "img:https://www.bloomberg.com/news/articles/2026-12-24/grounded-spicejet-faces-loss-of-all-its-boeing-jets-within-weeks": {
+  "checked_at": "2026-12-24T08:19:53Z",
+  "image": null
+ },
+ "img:https://www.bloomberg.com/news/articles/2026-12-24/imperial-board-minded-to-back-takeover-by-altria-japan-tobacco": {
+  "checked_at": "2026-12-24T08:19:53Z",
+  "image": null
+ },
+ "img:https://www.bloomberg.com/news/articles/2026-12-24/india-eases-foreign-investment-rules-tied-to-china-neighbors": {
+  "checked_at": "2026-12-24T08:19:53Z",
   "image": null
  },
  "img:https://www.bloomberg.com/news/articles/2026-12-24/japan-said-to-more-than-double-retail-jgb-sales-to-95-8-billion": {
@@ -116645,8 +117527,20 @@
   "checked_at": "2026-12-24T01:59:57Z",
   "image": null
  },
+ "img:https://www.bloomberg.com/news/articles/2026-12-24/nissan-credit-outlook-brightens-on-reported-honda-toyota-ties": {
+  "checked_at": "2026-12-24T08:19:53Z",
+  "image": null
+ },
+ "img:https://www.bloomberg.com/news/articles/2026-12-24/south-africa-s-transnet-needs-higher-rail-volumes-to-break-even": {
+  "checked_at": "2026-12-24T08:19:53Z",
+  "image": null
+ },
  "img:https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom": {
   "checked_at": "2026-12-24T01:59:57Z",
+  "image": null
+ },
+ "img:https://www.bloomberg.com/news/articles/2026-12-24/us-plans-45-billion-lng-sales-to-europe-over-13-years-ft-says": {
+  "checked_at": "2026-12-24T08:19:53Z",
   "image": null
  },
  "img:https://www.bloomberg.com/news/articles/2026-12-24/vietjet-plans-to-start-australian-airline-in-first-half-of-2027": {
@@ -116783,6 +117677,10 @@
  },
  "img:https://www.bloomberg.com/news/live-blog/2026-12-23/ftse-100-live-updates-pound-bonds-ai-stocks-bitcoin-what-s-moving-uk-markets-right-now-markets-today": {
   "checked_at": "2026-12-23T07:56:48Z",
+  "image": null
+ },
+ "img:https://www.bloomberg.com/news/live-blog/2026-12-24/ftse-100-live-updates-pound-bonds-oil-prices-ai-stocks-us-china-trade-what-s-moving-uk-markets-right-now-markets-today": {
+  "checked_at": "2026-12-24T08:19:53Z",
   "image": null
  },
  "img:https://www.bloomberg.com/news/newsletters/2026-11-01/apple-touch-screen-macbook-pro-impressions-software-division-gaming-shake-up": {
@@ -117039,6 +117937,10 @@
  },
  "img:https://www.bloomberg.com/news/newsletters/2026-12-23/uk-s-ftse-100-offers-a-haven-from-tech-stock-turmoil": {
   "checked_at": "2026-12-23T07:56:48Z",
+  "image": null
+ },
+ "img:https://www.bloomberg.com/news/newsletters/2026-12-24/-30-billion-imperial-brands-bid-brings-ftse-100-s-biggest-deal-since-2018-closer": {
+  "checked_at": "2026-12-24T08:19:53Z",
   "image": null
  },
  "img:https://www.bloomberg.com/news/videos/2026-10-31/bolsonaro-leaves-brazil-after-rejecting-election-video": {
@@ -119127,6 +120029,22 @@
  },
  "img:https://www.bloomberg.com/news/videos/2026-12-23/will-the-smart-glass-market-overcome-privacy-concerns-video": {
   "checked_at": "2026-12-23T15:21:20Z",
+  "image": null
+ },
+ "img:https://www.bloomberg.com/news/videos/2026-12-24/diverging-outlooks-for-european-equities-in-2027-video": {
+  "checked_at": "2026-12-24T08:19:53Z",
+  "image": null
+ },
+ "img:https://www.bloomberg.com/news/videos/2026-12-24/horizons-middle-east-africa-12-24-2026-video": {
+  "checked_at": "2026-12-24T08:19:53Z",
+  "image": null
+ },
+ "img:https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video": {
+  "checked_at": "2026-12-24T08:19:53Z",
+  "image": null
+ },
+ "img:https://www.bloomberg.com/news/videos/2026-12-24/the-impact-of-the-ukraine-war-on-european-defense-video": {
+  "checked_at": "2026-12-24T08:19:53Z",
   "image": null
  },
  "img:https://www.bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video": {
@@ -121453,6 +122371,10 @@
   "checked_at": "2026-12-22T04:27:04Z",
   "image": null
  },
+ "img:https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/": {
+  "checked_at": "2026-12-24T08:19:53Z",
+  "image": null
+ },
  "img:https://www.reuters.com/business/energy/oil-prices-fall-expectations-coming-supply-surplus-2026-11-16/": {
   "checked_at": "2026-11-16T03:17:55Z",
   "image": null
@@ -121743,6 +122665,10 @@
  },
  "img:https://www.reuters.com/business/retail-consumer/european-luxury-stocks-shed-375-billion-bruising-2026-2026-12-21/": {
   "checked_at": "2026-12-21T07:58:16Z",
+  "image": null
+ },
+ "img:https://www.reuters.com/business/retail-consumer/how-chinas-dreame-went-2-billion-state-pledges-bailout-2026-12-24/": {
+  "checked_at": "2026-12-24T08:19:53Z",
   "image": null
  },
  "img:https://www.reuters.com/business/retail-consumer/ice-cream-sector-investors-sights-demand-sweet-treats-remains-strong-2026-12-11/": {
@@ -122585,6 +123511,10 @@
   "checked_at": "2026-11-14T16:11:01Z",
   "image": null
  },
+ "img:https://www.reuters.com/world/china/nissan-shares-surge-most-2-years-reports-toyota-tie-up-talks-2026-12-24/": {
+  "checked_at": "2026-12-24T08:19:53Z",
+  "image": null
+ },
  "img:https://www.reuters.com/world/china/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-2026-12-16/": {
   "checked_at": "2026-12-16T06:49:15Z",
   "image": null
@@ -122765,6 +123695,10 @@
   "checked_at": "2026-12-12T21:06:51Z",
   "image": null
  },
+ "img:https://www.reuters.com/world/europe/two-dead-ukrainian-drone-strikes-russia-governors-say-2026-12-24/": {
+  "checked_at": "2026-12-24T08:19:53Z",
+  "image": null
+ },
  "img:https://www.reuters.com/world/europe/two-kiled-least-10-injured-shooting-polish-city-krakow-tvn24-reports-2026-11-07/": {
   "checked_at": "2026-11-07T17:01:01Z",
   "image": null
@@ -122829,6 +123763,10 @@
   "checked_at": "2026-12-20T07:12:18Z",
   "image": null
  },
+ "img:https://www.reuters.com/world/india/danish-brewer-carlsbergs-india-unit-lists-20-premium-after-396-million-ipo-2026-12-24/": {
+  "checked_at": "2026-12-24T08:19:53Z",
+  "image": null
+ },
  "img:https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/": {
   "checked_at": "2026-12-04T16:28:36Z",
   "image": null
@@ -122839,6 +123777,10 @@
  },
  "img:https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": {
   "checked_at": "2026-12-23T15:21:20Z",
+  "image": null
+ },
+ "img:https://www.reuters.com/world/india/gold-lacklustre-sticky-inflation-reinforces-fed-rate-hike-bets-2026-12-24/": {
+  "checked_at": "2026-12-24T08:19:53Z",
   "image": null
  },
  "img:https://www.reuters.com/world/india/gold-poised-second-weekly-fall-fed-rate-concerns-loom-2026-12-18/": {
@@ -123103,6 +124045,10 @@
  },
  "img:https://www.reuters.com/world/middle-east/saudi-arabia-says-it-destroyed-ballistic-missile-launched-by-yemens-houthis-2026-12-04/": {
   "checked_at": "2026-12-05T18:29:14Z",
+  "image": null
+ },
+ "img:https://www.reuters.com/world/middle-east/saudi-led-coalition-intercepts-houthi-missile-group-claims-attacks-kingdom-2026-12-24/": {
+  "checked_at": "2026-12-24T08:19:53Z",
   "image": null
  },
  "img:https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthi-drone-struck-gas-company-jeddah-2026-12-20/": {
@@ -126396,6 +127342,10 @@
  "img:https://www.washingtonpost.com/politics/2026/12/22/democrats-vow-block-trump-foundations-25m-deal-red-cross-headquarters/": {
   "checked_at": "2026-12-22T20:03:34Z",
   "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/2XP75X6QWEUFIE66ZDCEXKI2HY.JPG&amp;w=1440"
+ },
+ "img:https://www.washingtonpost.com/politics/2026/12/23/house-democrats-tap-high-powered-lawyer-brink-trump-probes/": {
+  "checked_at": "2026-12-24T08:19:53Z",
+  "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.amazonaws.com%2Fpublic%2FTZL5YGQX2JMG37XYDWMNGKMZ3Q_size-normalized.jpg&amp;w=1200"
  },
  "img:https://www.washingtonpost.com/politics/2026/12/23/trump-administration-extends-china-trade-truce/": {
   "checked_at": "2026-12-24T01:59:57Z",
@@ -130296,6 +131246,10 @@
  "img:https://www.zaobao.com.sg/en/news/singapore/prince-groups-singaporean-female-executive-granted-s160000-bail": {
   "checked_at": "2026-11-12T04:25:54Z",
   "image": "https://cassette.sphdigital.com.sg/image/zaobao/a5d698daae9cb582e77cc87a9a55ea2e0f5a917ca62a99a8304fda68c454987f"
+ },
+ "img:https://www.zaobao.com.sg/en/news/singapore/redants-trust-keeps-singapores-reputation-shining": {
+  "checked_at": "2026-12-24T08:19:53Z",
+  "image": "https://cassette.sphdigital.com.sg/image/zaobao/184d8e057a46de5a13ad837802a988cea20a250ae2b770c158888b7385d54914"
  },
  "img:https://www.zaobao.com.sg/en/news/singapore/rooted-singapore-connected-jiangsu-association-turns-decade-unity-social-value": {
   "checked_at": "2026-12-12T04:36:58Z",
@@ -144970,8 +145924,23 @@
   "ok": 0,
   "v": 3
  },
+ "synd:https://www.bloomberg.com/news/articles/2026-12-24/anglo-says-chile-copper-mine-will-be-halted-for-15-more-days": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/articles/2026-12-24/bangladesh-becomes-latest-customer-of-china-s-j-10-fighter-jet": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "synd:https://www.bloomberg.com/news/articles/2026-12-24/carlsberg-india-set-to-debut-as-liquor-makers-line-up-ipos": {
   "at": "2026-12-24T01:59:57Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/articles/2026-12-24/china-stages-maritime-drills-east-of-taiwan-to-show-jurisdiction": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -144980,8 +145949,43 @@
   "ok": 0,
   "v": 3
  },
+ "synd:https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/articles/2026-12-24/essilorluxottica-agrees-to-buy-canadian-retailer-new-look-vision": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/articles/2026-12-24/european-gas-set-for-longest-run-of-weekly-declines-since-2023": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "synd:https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path": {
   "at": "2026-12-24T01:59:57Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/articles/2026-12-24/goldman-sachs-to-buy-korea-s-top-navigation-app-for-449-million": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/articles/2026-12-24/grounded-spicejet-faces-loss-of-all-its-boeing-jets-within-weeks": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/articles/2026-12-24/imperial-board-minded-to-back-takeover-by-altria-japan-tobacco": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/articles/2026-12-24/india-eases-foreign-investment-rules-tied-to-china-neighbors": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -145000,13 +146004,58 @@
   "ok": 0,
   "v": 3
  },
+ "synd:https://www.bloomberg.com/news/articles/2026-12-24/nissan-credit-outlook-brightens-on-reported-honda-toyota-ties": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe": {
+  "at": "2026-12-24T08:19:53Z",
+  "image": "https://assets.theedgemarkets.com/AFP__20261110__D6ZC99E__v2__HighRes__SingaporeUsNvidiaProbeEspionage_20261224131318_AFP.jpg",
+  "ok": 1,
+  "provider": "The Edge Malaysia",
+  "published": "2026-12-24T13:15:01+08:00",
+  "title": "Singapore to bring criminal charges in Megaspeed probe",
+  "url": "https://theedgemalaysia.com/node/830944",
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/articles/2026-12-24/south-africa-s-transnet-needs-higher-rail-volumes-to-break-even": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "synd:https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom": {
   "at": "2026-12-24T01:59:57Z",
   "ok": 0,
   "v": 3
  },
+ "synd:https://www.bloomberg.com/news/articles/2026-12-24/thai-rice-farmers-face-planting-cuts-despite-surging-prices": {
+  "at": "2026-12-24T08:19:53Z",
+  "image": "https://assets.theedgemarkets.com/paddy-thailand_20261224130048_Bloomberg.jpg",
+  "ok": 1,
+  "provider": "The Edge Malaysia",
+  "published": "2026-12-24T13:06:25+08:00",
+  "title": "Thai rice farmers face planting cuts despite surging prices",
+  "url": "https://theedgemalaysia.com/node/830943",
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/articles/2026-12-24/us-plans-45-billion-lng-sales-to-europe-over-13-years-ft-says": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "synd:https://www.bloomberg.com/news/articles/2026-12-24/vietjet-plans-to-start-australian-airline-in-first-half-of-2027": {
   "at": "2026-12-24T01:59:57Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/articles/2026-12-24/what-could-knock-the-global-economy-off-course-in-2027": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -145417,6 +146466,11 @@
  },
  "synd:https://www.bloomberg.com/news/live-blog/2026-12-23/ftse-100-live-updates-pound-bonds-ai-stocks-bitcoin-what-s-moving-uk-markets-right-now-markets-today": {
   "at": "2026-12-23T07:56:48Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/live-blog/2026-12-24/ftse-100-live-updates-pound-bonds-oil-prices-ai-stocks-us-china-trade-what-s-moving-uk-markets-right-now-markets-today": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -146241,6 +147295,11 @@
  },
  "synd:https://www.bloomberg.com/news/newsletters/2026-12-23/us-china-trade-truce-and-chips": {
   "at": "2026-12-23T15:21:20Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/newsletters/2026-12-24/-30-billion-imperial-brands-bid-brings-ftse-100-s-biggest-deal-since-2018-closer": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -153049,6 +154108,71 @@
   "ok": 0,
   "v": 3
  },
+ "synd:https://www.bloomberg.com/news/videos/2026-12-24/botswana-s-diamond-dilemma-what-comes-next-video": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/videos/2026-12-24/can-china-s-comac-become-a-global-aviation-player-video": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/videos/2026-12-24/can-jsw-become-india-s-next-car-giant-video": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/videos/2026-12-24/diverging-outlooks-for-european-equities-in-2027-video": {
+  "at": "2026-12-24T08:19:53Z",
+  "image": "https://s.yimg.com/lo/mysterio/api/5576d190796f878638bed8b62b326c9aaa19b4db152b2e8e665d250df81b5ff0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_markets_video_2%2Ff79ad18da876445ac31cc3704e52ff86.jpg",
+  "ok": 1,
+  "provider": "Yahoo Finance",
+  "published": null,
+  "title": "Diverging Outlooks for European Equities in 2027",
+  "url": "https://finance.yahoo.com/video/diverging-outlooks-european-equities-2027-064430385.html",
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/videos/2026-12-24/edward-enninful-on-leaving-vogue-and-the-90s": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/videos/2026-12-24/horizons-middle-east-africa-12-24-2026-video": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/videos/2026-12-24/india-s-bank-reforms-hinge-on-investor-confidence-video": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/videos/2026-12-24/nissan-jumps-on-reports-of-honda-merger-talk-video": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/videos/2026-12-24/the-china-show-12-24-2026-video": {
+  "at": "2026-12-24T08:19:53Z",
+  "image": "https://s.yimg.com/lo/mysterio/api/bd8cf9bf175a3876f8622579616b294141c647244e9517977c270034949d55cb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F48bd34b4-84e4-442a-9365-8744c881749f",
+  "ok": 1,
+  "provider": "Yahoo Finance",
+  "published": null,
+  "title": "US, China agree to extend trade truce for another 6 months, Trump says",
+  "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-trump-says-224801779.html",
+  "v": 3
+ },
+ "synd:https://www.bloomberg.com/news/videos/2026-12-24/the-impact-of-the-ukraine-war-on-european-defense-video": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "synd:https://www.bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video": {
   "at": "2026-12-24T01:59:57Z",
   "image": "https://s.yimg.com/lo/mysterio/api/bd8cf9bf175a3876f8622579616b294141c647244e9517977c270034949d55cb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F48bd34b4-84e4-442a-9365-8744c881749f",
@@ -153736,6 +154860,11 @@
   "ok": 0,
   "v": 3
  },
+ "synd:https://www.ft.com/content/029555c2-d7b5-4089-91a5-fc80ea736a29?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "synd:https://www.ft.com/content/030c23f5-0a5e-46db-85ee-fc7304444635?syn-25a6b1a6=1": {
   "at": "2026-12-14T01:25:24Z",
   "ok": 0,
@@ -153828,6 +154957,11 @@
  },
  "synd:https://www.ft.com/content/06aada93-367e-48ec-8742-ccc7f99037a1": {
   "at": "2026-11-29T22:18:05Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.ft.com/content/070050c7-27e8-45e6-8ad6-b6c83a28df27?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -154455,6 +155589,11 @@
   "ok": 0,
   "v": 3
  },
+ "synd:https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "synd:https://www.ft.com/content/1c00fa7b-902c-41c0-909d-eab073dee0aa?syn-25a6b1a6=1": {
   "at": "2026-11-14T21:41:41Z",
   "ok": 0,
@@ -154472,6 +155611,11 @@
  },
  "synd:https://www.ft.com/content/1c6fe6b7-ab5d-4ce8-82ef-cb3a158e39a1?syn-25a6b1a6=1": {
   "at": "2026-12-21T07:58:16Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.ft.com/content/1cac8788-b88e-49f4-afcb-f7556a7bf1f6?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -154522,6 +155666,11 @@
  },
  "synd:https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1": {
   "at": "2026-12-05T09:53:07Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -154641,6 +155790,11 @@
  },
  "synd:https://www.ft.com/content/23b80ef5-7937-4d0b-bc19-03f0ff35d9ab?syn-25a6b1a6=1": {
   "at": "2026-12-16T06:49:15Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -155054,6 +156208,11 @@
   "ok": 0,
   "v": 3
  },
+ "synd:https://www.ft.com/content/2f9714e9-1846-4fd9-a1f8-8742d5795fdf": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "synd:https://www.ft.com/content/2fd462dc-a8fe-412e-a05f-226f9d7a0028?syn-25a6b1a6=1": {
   "at": "2026-11-20T14:25:55Z",
   "ok": 0,
@@ -155383,6 +156542,11 @@
   "ok": 0,
   "v": 3
  },
+ "synd:https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "synd:https://www.ft.com/content/3a97fa7f-c173-4fe9-ad23-093f27550529?syn-25a6b1a6=1": {
   "at": "2026-11-26T13:16:12Z",
   "ok": 0,
@@ -155505,6 +156669,11 @@
  },
  "synd:https://www.ft.com/content/3de95597-b594-46be-91ac-170b7220d058?syn-25a6b1a6=1": {
   "at": "2026-12-04T06:24:58Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.ft.com/content/3e01818c-77a3-499f-b30b-a23d62842be0?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -155719,6 +156888,11 @@
  },
  "synd:https://www.ft.com/content/450920b9-82b8-4a66-960b-5740aa7f94ae?syn-25a6b1a6=1": {
   "at": "2026-11-26T22:39:15Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.ft.com/content/451786a5-da02-4384-aa60-fe2f7ac84bba?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -156256,6 +157430,11 @@
  },
  "synd:https://www.ft.com/content/548804b5-855f-44b4-8910-da0d30b2d672?syn-25a6b1a6=1": {
   "at": "2026-12-18T07:24:03Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -157263,6 +158442,11 @@
   "ok": 0,
   "v": 3
  },
+ "synd:https://www.ft.com/content/77325e2e-033b-458b-ad79-7ecd30fbbc9c?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "synd:https://www.ft.com/content/7756351f-c5f3-4e63-a96e-7c7d098ed30e?syn-25a6b1a6=1": {
   "at": "2026-12-05T00:17:00Z",
   "ok": 0,
@@ -157848,6 +159032,11 @@
   "ok": 0,
   "v": 3
  },
+ "synd:https://www.ft.com/content/8a4c8c75-318d-418b-99e5-7bea57f635ce?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "synd:https://www.ft.com/content/8a8d973e-e476-4578-80a9-26e9c6e5f912?syn-25a6b1a6=1": {
   "at": "2026-11-28T03:13:47Z",
   "ok": 0,
@@ -158149,6 +159338,11 @@
  },
  "synd:https://www.ft.com/content/94f4dca1-b01d-4878-bdaa-72dd6fd0b1fa?syn-25a6b1a6=1": {
   "at": "2026-12-04T16:28:36Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.ft.com/content/9535b748-e41b-4100-b731-3aee2c706c10": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -158462,6 +159656,11 @@
   "ok": 0,
   "v": 3
  },
+ "synd:https://www.ft.com/content/a00556b0-cac7-488b-b8f0-6cf3bbaa1766": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "synd:https://www.ft.com/content/a025b30b-49d4-401d-928b-99ee12a9ea49": {
   "at": "2026-12-23T15:21:20Z",
   "ok": 0,
@@ -158494,6 +159693,11 @@
  },
  "synd:https://www.ft.com/content/a0fe7fae-3a7a-45b3-ac22-cae3a2c074e6?syn-25a6b1a6=1": {
   "at": "2026-12-07T10:35:38Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.ft.com/content/a181e32e-45a1-44bc-879e-3fe273dd0007?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -158534,6 +159738,11 @@
  },
  "synd:https://www.ft.com/content/a2b10ee3-216f-4b1c-b70b-356039893890?syn-25a6b1a6=1": {
   "at": "2026-12-16T06:49:15Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.ft.com/content/a3404d6e-10f3-4eac-8058-de79986a183e?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -158602,6 +159811,11 @@
   "ok": 0,
   "v": 3
  },
+ "synd:https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "synd:https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1": {
   "at": "2026-12-23T15:21:20Z",
   "ok": 0,
@@ -158654,6 +159868,11 @@
  },
  "synd:https://www.ft.com/content/a93307a7-e2cd-4abd-bd89-c38832d8c40e?syn-25a6b1a6=1": {
   "at": "2026-11-12T04:25:54Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -159149,6 +160368,11 @@
   "url": "https://uk.finance.yahoo.com/news/imperial-brands-considers-29-1-131504861.html",
   "v": 3
  },
+ "synd:https://www.ft.com/content/ba0c50e4-a97d-4cf5-b40d-fd802d04d9ca": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "synd:https://www.ft.com/content/bafa0748-8762-4810-8441-bbf32ccbe4dc": {
   "at": "2026-11-28T08:43:02Z",
   "ok": 0,
@@ -159244,6 +160468,11 @@
  },
  "synd:https://www.ft.com/content/bdbeeeff-d7d9-4062-bf9f-b37f180485d5?syn-25a6b1a6=1": {
   "at": "2026-11-25T10:34:25Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.ft.com/content/bdc1bfa0-a6a6-4b36-85f9-d816184e75cb?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -159861,6 +161090,11 @@
   "ok": 0,
   "v": 3
  },
+ "synd:https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "synd:https://www.ft.com/content/d65da83d-afec-4f32-8e25-65a8a566d649?syn-25a6b1a6=1": {
   "at": "2026-11-29T04:00:58Z",
   "ok": 0,
@@ -159953,6 +161187,11 @@
  },
  "synd:https://www.ft.com/content/dbf8d003-aa1d-4f23-9702-45fcff4360fd?syn-25a6b1a6=1": {
   "at": "2026-11-14T21:41:41Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -160121,6 +161360,11 @@
   "ok": 0,
   "v": 3
  },
+ "synd:https://www.ft.com/content/e37611e0-16ec-4afe-8c3c-d532fcb3b45a?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "synd:https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1": {
   "at": "2026-12-02T05:14:22Z",
   "ok": 0,
@@ -160168,6 +161412,11 @@
  },
  "synd:https://www.ft.com/content/e4c46beb-b0bc-4d4b-afab-5682eddc8ed0?syn-25a6b1a6=1": {
   "at": "2026-11-18T04:46:50Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.ft.com/content/e4eafd46-f367-4f7a-a854-5c14efe076b7?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -160367,6 +161616,11 @@
  },
  "synd:https://www.ft.com/content/eb962b8c-4aff-4a61-b6ba-38376061ff4d?syn-25a6b1a6=1": {
   "at": "2026-12-23T07:56:48Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.ft.com/content/ebb771af-1c4e-44e7-b165-633d298b05dd?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -160928,6 +162182,11 @@
   "ok": 0,
   "v": 3
  },
+ "synd:https://www.ft.com/content/fb9c3bdf-5310-4535-89e4-04561f4ed188?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "synd:https://www.ft.com/content/fc3f06dc-8c0b-472b-af3a-88be949a088c": {
   "at": "2026-12-06T18:20:06Z",
   "ok": 0,
@@ -160960,6 +162219,11 @@
  },
  "synd:https://www.ft.com/content/fd5a3011-6eed-44a1-b8c1-60f8319cf754?syn-25a6b1a6=1": {
   "at": "2026-12-03T05:42:12Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.ft.com/content/fd7ce2be-d82f-4cf4-8257-104afb831021?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -161075,6 +162339,11 @@
  },
  "synd:https://www.ft.com/video/06206392-4100-4aa2-86e7-e38e4ceb9138?syn-25a6b1a6=1": {
   "at": "2026-11-22T22:52:56Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.ft.com/video/8292ff92-5ed6-4f0d-8a86-1b91a4e5c805?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -164452,6 +165721,11 @@
  },
  "synd:https://www.wsj.com/finance/stocks/asian-equities-rise-amid-improved-sentiment-toward-artificial-intelligence-1c3b1afd": {
   "at": "2026-12-21T07:58:16Z",
+  "ok": 0,
+  "v": 3
+ },
+ "synd:https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -183686,6 +184960,11 @@
   "ok": 1,
   "v": 3
  },
+ "text:https://news.tvb.com/en/1213003": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
  "text:https://news.tvb.com/en/1213005": {
   "at": "2026-12-21T07:58:16Z",
   "ok": 1,
@@ -183698,6 +184977,11 @@
  },
  "text:https://news.tvb.com/en/1213011": {
   "at": "2026-12-23T07:56:48Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213012": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 1,
   "v": 3
  },
@@ -183733,6 +185017,11 @@
  },
  "text:https://news.tvb.com/en/1213029": {
   "at": "2026-12-23T07:56:48Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213032": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 1,
   "v": 3
  },
@@ -184063,6 +185352,11 @@
  },
  "text:https://news.tvb.com/en/1213189": {
   "at": "2026-12-22T04:27:04Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213190": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 1,
   "v": 3
  },
@@ -184858,6 +186152,151 @@
  },
  "text:https://news.tvb.com/en/1213559": {
   "at": "2026-12-24T01:59:57Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213560": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213568": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213569": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213571": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213574": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213575": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213576": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213579": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213581": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213586": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213589": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213592": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213593": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213595": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213597": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213599": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213602": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213603": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213611": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213612": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213613": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213625": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213629": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213630": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213633": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213636": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213637": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213640": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://news.tvb.com/en/1213641": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 1,
   "v": 3
  },
@@ -196097,8 +197536,23 @@
   "ok": 0,
   "v": 3
  },
+ "text:https://www.bloomberg.com/news/articles/2026-12-24/anglo-says-chile-copper-mine-will-be-halted-for-15-more-days": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.bloomberg.com/news/articles/2026-12-24/bangladesh-becomes-latest-customer-of-china-s-j-10-fighter-jet": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "text:https://www.bloomberg.com/news/articles/2026-12-24/carlsberg-india-set-to-debut-as-liquor-makers-line-up-ipos": {
   "at": "2026-12-24T01:59:57Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.bloomberg.com/news/articles/2026-12-24/china-stages-maritime-drills-east-of-taiwan-to-show-jurisdiction": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -196107,8 +197561,43 @@
   "ok": 0,
   "v": 3
  },
+ "text:https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.bloomberg.com/news/articles/2026-12-24/essilorluxottica-agrees-to-buy-canadian-retailer-new-look-vision": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.bloomberg.com/news/articles/2026-12-24/european-gas-set-for-longest-run-of-weekly-declines-since-2023": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "text:https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path": {
   "at": "2026-12-24T01:59:57Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.bloomberg.com/news/articles/2026-12-24/goldman-sachs-to-buy-korea-s-top-navigation-app-for-449-million": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.bloomberg.com/news/articles/2026-12-24/grounded-spicejet-faces-loss-of-all-its-boeing-jets-within-weeks": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.bloomberg.com/news/articles/2026-12-24/imperial-board-minded-to-back-takeover-by-altria-japan-tobacco": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.bloomberg.com/news/articles/2026-12-24/india-eases-foreign-investment-rules-tied-to-china-neighbors": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -196127,13 +197616,48 @@
   "ok": 0,
   "v": 3
  },
+ "text:https://www.bloomberg.com/news/articles/2026-12-24/nissan-credit-outlook-brightens-on-reported-honda-toyota-ties": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.bloomberg.com/news/articles/2026-12-24/south-africa-s-transnet-needs-higher-rail-volumes-to-break-even": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "text:https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom": {
   "at": "2026-12-24T01:59:57Z",
   "ok": 0,
   "v": 3
  },
+ "text:https://www.bloomberg.com/news/articles/2026-12-24/thai-rice-farmers-face-planting-cuts-despite-surging-prices": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.bloomberg.com/news/articles/2026-12-24/us-plans-45-billion-lng-sales-to-europe-over-13-years-ft-says": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "text:https://www.bloomberg.com/news/articles/2026-12-24/vietjet-plans-to-start-australian-airline-in-first-half-of-2027": {
   "at": "2026-12-24T01:59:57Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.bloomberg.com/news/articles/2026-12-24/what-could-knock-the-global-economy-off-course-in-2027": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -196453,6 +197977,11 @@
  },
  "text:https://www.bloomberg.com/news/live-blog/2026-12-23/ftse-100-live-updates-pound-bonds-ai-stocks-bitcoin-what-s-moving-uk-markets-right-now-markets-today": {
   "at": "2026-12-23T07:56:48Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.bloomberg.com/news/live-blog/2026-12-24/ftse-100-live-updates-pound-bonds-oil-prices-ai-stocks-us-china-trade-what-s-moving-uk-markets-right-now-markets-today": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -197034,6 +198563,11 @@
  },
  "text:https://www.bloomberg.com/news/newsletters/2026-12-23/uk-s-ftse-100-offers-a-haven-from-tech-stock-turmoil": {
   "at": "2026-12-23T07:56:48Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.bloomberg.com/news/newsletters/2026-12-24/-30-billion-imperial-brands-bid-brings-ftse-100-s-biggest-deal-since-2018-closer": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -201911,6 +203445,51 @@
   "ok": 0,
   "v": 3
  },
+ "text:https://www.bloomberg.com/news/videos/2026-12-24/botswana-s-diamond-dilemma-what-comes-next-video": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.bloomberg.com/news/videos/2026-12-24/diverging-outlooks-for-european-equities-in-2027-video": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.bloomberg.com/news/videos/2026-12-24/edward-enninful-on-leaving-vogue-and-the-90s": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.bloomberg.com/news/videos/2026-12-24/horizons-middle-east-africa-12-24-2026-video": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.bloomberg.com/news/videos/2026-12-24/india-s-bank-reforms-hinge-on-investor-confidence-video": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.bloomberg.com/news/videos/2026-12-24/nissan-jumps-on-reports-of-honda-merger-talk-video": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.bloomberg.com/news/videos/2026-12-24/the-china-show-12-24-2026-video": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.bloomberg.com/news/videos/2026-12-24/the-impact-of-the-ukraine-war-on-european-defense-video": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "text:https://www.bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video": {
   "at": "2026-12-24T01:59:57Z",
   "ok": 1,
@@ -202389,6 +203968,11 @@
   "ok": 0,
   "v": 3
  },
+ "text:https://www.ft.com/content/029555c2-d7b5-4089-91a5-fc80ea736a29?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "text:https://www.ft.com/content/030c23f5-0a5e-46db-85ee-fc7304444635?syn-25a6b1a6=1": {
   "at": "2026-12-14T01:25:24Z",
   "ok": 0,
@@ -202462,6 +204046,11 @@
  "text:https://www.ft.com/content/06e2f3a7-f1db-4d9a-bf8d-92e362893a95?syn-25a6b1a6=1": {
   "at": "2026-11-03T01:58:19Z",
   "ok": 1
+ },
+ "text:https://www.ft.com/content/070050c7-27e8-45e6-8ad6-b6c83a28df27?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
  },
  "text:https://www.ft.com/content/0700baee-1a7f-4dc4-ac95-5b98e1868d96?syn-25a6b1a6=1": {
   "at": "2026-11-07T09:52:30Z",
@@ -202923,6 +204512,11 @@
   "ok": 0,
   "v": 3
  },
+ "text:https://www.ft.com/content/1cac8788-b88e-49f4-afcb-f7556a7bf1f6?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "text:https://www.ft.com/content/1cbee3e3-b4cf-4831-bd4e-ac1653c7c7c7?syn-25a6b1a6=1": {
   "at": "2026-11-14T08:10:20Z",
   "ok": 0,
@@ -202959,6 +204553,11 @@
  },
  "text:https://www.ft.com/content/1e21f9cc-ee22-461b-af53-af242f44c3f6?syn-25a6b1a6=1": {
   "at": "2026-12-09T13:47:24Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -203039,6 +204638,11 @@
  },
  "text:https://www.ft.com/content/23b80ef5-7937-4d0b-bc19-03f0ff35d9ab?syn-25a6b1a6=1": {
   "at": "2026-12-16T06:49:15Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -203332,6 +204936,11 @@
   "ok": 0,
   "v": 3
  },
+ "text:https://www.ft.com/content/2f9714e9-1846-4fd9-a1f8-8742d5795fdf": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "text:https://www.ft.com/content/2fd462dc-a8fe-412e-a05f-226f9d7a0028?syn-25a6b1a6=1": {
   "at": "2026-11-20T14:25:55Z",
   "ok": 0,
@@ -203527,6 +205136,11 @@
   "ok": 0,
   "v": 3
  },
+ "text:https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "text:https://www.ft.com/content/3a97fa7f-c173-4fe9-ad23-093f27550529?syn-25a6b1a6=1": {
   "at": "2026-11-26T13:16:12Z",
   "ok": 0,
@@ -203628,6 +205242,11 @@
  },
  "text:https://www.ft.com/content/3de95597-b594-46be-91ac-170b7220d058?syn-25a6b1a6=1": {
   "at": "2026-12-04T06:24:58Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.ft.com/content/3e01818c-77a3-499f-b30b-a23d62842be0?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -204122,6 +205741,11 @@
  },
  "text:https://www.ft.com/content/5477cfa0-a925-47c0-8b84-f6a5504a19ce": {
   "at": "2026-12-04T06:24:58Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -205234,6 +206858,11 @@
   "ok": 0,
   "v": 3
  },
+ "text:https://www.ft.com/content/8a4c8c75-318d-418b-99e5-7bea57f635ce?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "text:https://www.ft.com/content/8aafaa00-9b46-4513-9be9-b5ec5c6d123f?syn-25a6b1a6=1": {
   "at": "2026-11-27T05:28:11Z",
   "ok": 0,
@@ -205455,6 +207084,11 @@
  },
  "text:https://www.ft.com/content/94aa4846-58c6-4c17-b25a-095f122b4809?syn-25a6b1a6=1": {
   "at": "2026-11-11T00:16:33Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.ft.com/content/9535b748-e41b-4100-b731-3aee2c706c10": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -205717,6 +207351,11 @@
   "ok": 0,
   "v": 3
  },
+ "text:https://www.ft.com/content/a181e32e-45a1-44bc-879e-3fe273dd0007?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "text:https://www.ft.com/content/a1911d95-dba4-4042-a1d8-c72cb88084d8?syn-25a6b1a6=1": {
   "at": "2026-12-19T00:55:44Z",
   "ok": 0,
@@ -205749,6 +207388,11 @@
  },
  "text:https://www.ft.com/content/a2b10ee3-216f-4b1c-b70b-356039893890?syn-25a6b1a6=1": {
   "at": "2026-12-16T06:49:15Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.ft.com/content/a3404d6e-10f3-4eac-8058-de79986a183e?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -205817,6 +207461,11 @@
   "ok": 0,
   "v": 3
  },
+ "text:https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "text:https://www.ft.com/content/a7e56085-8e78-461b-89e6-eade8a3d022c?syn-25a6b1a6=1": {
   "at": "2026-12-05T09:53:07Z",
   "ok": 0,
@@ -205849,6 +207498,11 @@
  },
  "text:https://www.ft.com/content/a93307a7-e2cd-4abd-bd89-c38832d8c40e?syn-25a6b1a6=1": {
   "at": "2026-11-12T04:25:54Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -206212,6 +207866,11 @@
   "ok": 0,
   "v": 3
  },
+ "text:https://www.ft.com/content/ba0c50e4-a97d-4cf5-b40d-fd802d04d9ca": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "text:https://www.ft.com/content/bafa0748-8762-4810-8441-bbf32ccbe4dc": {
   "at": "2026-11-28T08:43:02Z",
   "ok": 0,
@@ -206288,6 +207947,11 @@
  },
  "text:https://www.ft.com/content/bdbeeeff-d7d9-4062-bf9f-b37f180485d5?syn-25a6b1a6=1": {
   "at": "2026-11-25T10:34:25Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.ft.com/content/bdc1bfa0-a6a6-4b36-85f9-d816184e75cb?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -206713,6 +208377,11 @@
   "ok": 0,
   "v": 3
  },
+ "text:https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "text:https://www.ft.com/content/d65da83d-afec-4f32-8e25-65a8a566d649?syn-25a6b1a6=1": {
   "at": "2026-11-29T04:00:58Z",
   "ok": 0,
@@ -206793,6 +208462,11 @@
  },
  "text:https://www.ft.com/content/dbf8d003-aa1d-4f23-9702-45fcff4360fd?syn-25a6b1a6=1": {
   "at": "2026-11-14T08:10:20Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -206932,6 +208606,11 @@
  },
  "text:https://www.ft.com/content/e372642c-81a5-4098-8fdf-d118d22fa896?syn-25a6b1a6=1": {
   "at": "2026-11-08T16:23:39Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.ft.com/content/e37611e0-16ec-4afe-8c3c-d532fcb3b45a?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -207468,6 +209147,11 @@
   "ok": 0,
   "v": 3
  },
+ "text:https://www.ft.com/content/fb9c3bdf-5310-4535-89e4-04561f4ed188?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "text:https://www.ft.com/content/fc3f06dc-8c0b-472b-af3a-88be949a088c": {
   "at": "2026-12-06T18:20:06Z",
   "ok": 0,
@@ -207485,6 +209169,11 @@
  },
  "text:https://www.ft.com/content/fd5a3011-6eed-44a1-b8c1-60f8319cf754?syn-25a6b1a6=1": {
   "at": "2026-12-03T05:42:12Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.ft.com/content/fd7ce2be-d82f-4cf4-8257-104afb831021?syn-25a6b1a6=1": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -214849,6 +216538,16 @@
   "ok": 0,
   "v": 3
  },
+ "text:https://www.nytimes.com/2026/12/24/opinion/apple-crumble-sandwich-christmas-britain-food.html": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.nytimes.com/2026/12/24/opinion/israel-eisenkot-democracy.html": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "text:https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html": {
   "at": "2026-11-28T22:15:42Z",
   "ok": 0,
@@ -215728,6 +217427,11 @@
   "ok": 0,
   "v": 3
  },
+ "text:https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "text:https://www.reuters.com/business/energy/oil-prices-edge-higher-houthi-attacks-riyadh-raise-supply-concerns-2026-11-20/": {
   "at": "2026-11-20T04:27:52Z",
   "ok": 0,
@@ -215825,6 +217529,11 @@
  },
  "text:https://www.reuters.com/business/energy/us-iran-war-triggers-profound-shift-energy-markets-iea-chief-tells-ft-2026-12-23/": {
   "at": "2026-12-23T15:21:20Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.reuters.com/business/energy/us-plans-45-billion-lng-sales-europe-over-next-13-years-ft-reports-2026-12-24/": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -216453,6 +218162,11 @@
   "ok": 0,
   "v": 3
  },
+ "text:https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "text:https://www.reuters.com/business/openai-secures-11-billion-funding-125-trillion-valuation-bloomberg-news-reports-2026-11-06/": {
   "at": "2026-11-07T10:05:28Z",
   "ok": 0,
@@ -216505,6 +218219,11 @@
  },
  "text:https://www.reuters.com/business/retail-consumer/global-fashion-brands-shift-orders-bangladesh-india-amid-unrest-2026-11-27/": {
   "at": "2026-11-27T15:40:07Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.reuters.com/business/retail-consumer/how-chinas-dreame-went-2-billion-state-pledges-bailout-2026-12-24/": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -217395,6 +219114,11 @@
  },
  "text:https://www.reuters.com/lifestyle/take-two-set-shatter-sales-records-gta-vi-launches-massive-fanfare-2026-11-19/": {
   "at": "2026-11-19T22:47:37Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.reuters.com/markets/asia/boj-chief-highlights-ai-key-factor-affecting-rate-hike-pace-timing-2026-12-24/": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -218662,6 +220386,11 @@
   "ok": 0,
   "v": 3
  },
+ "text:https://www.reuters.com/world/china/nissan-shares-surge-most-2-years-reports-toyota-tie-up-talks-2026-12-24/": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "text:https://www.reuters.com/world/china/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-2026-12-16/": {
   "at": "2026-12-16T06:49:15Z",
   "ok": 0,
@@ -219096,6 +220825,11 @@
   "ok": 0,
   "v": 3
  },
+ "text:https://www.reuters.com/world/europe/two-dead-ukrainian-drone-strikes-russia-governors-say-2026-12-24/": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "text:https://www.reuters.com/world/europe/two-kiled-least-10-injured-shooting-polish-city-krakow-tvn24-reports-2026-11-07/": {
   "at": "2026-11-07T17:01:01Z",
   "ok": 0,
@@ -219236,6 +220970,11 @@
   "ok": 0,
   "v": 3
  },
+ "text:https://www.reuters.com/world/india/danish-brewer-carlsbergs-india-unit-lists-20-premium-after-396-million-ipo-2026-12-24/": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "text:https://www.reuters.com/world/india/drinks-giants-resist-indian-demands-reveal-scotch-secrets-labels-2026-12-18/": {
   "at": "2026-12-18T20:10:24Z",
   "ok": 0,
@@ -219263,6 +221002,11 @@
  },
  "text:https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": {
   "at": "2026-12-23T07:56:48Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.reuters.com/world/india/gold-lacklustre-sticky-inflation-reinforces-fed-rate-hike-bets-2026-12-24/": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -219741,6 +221485,11 @@
  },
  "text:https://www.reuters.com/world/middle-east/saudi-arabia-says-it-destroyed-ballistic-missile-launched-by-yemens-houthis-2026-12-04/": {
   "at": "2026-12-05T18:29:14Z",
+  "ok": 0,
+  "v": 3
+ },
+ "text:https://www.reuters.com/world/middle-east/saudi-led-coalition-intercepts-houthi-missile-group-claims-attacks-kingdom-2026-12-24/": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 0,
   "v": 3
  },
@@ -220924,6 +222673,11 @@
   "ok": 1,
   "v": 3
  },
+ "text:https://www.scmp.com/business/china-business/article/3379223/pure-evs-cross-50-milestone-battery-tech-drives-electrification-chinas-roads": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
  "text:https://www.scmp.com/business/china-evs/article/3374044/chinas-cutthroat-car-market-southeast-asias-electric-vehicle-boom-7-ev-reads": {
   "at": "2026-11-11T08:29:13Z",
   "ok": 1,
@@ -220961,6 +222715,11 @@
  },
  "text:https://www.scmp.com/business/china-evs/article/3379087/ex-volkswagen-ceos-warning-nio-xpeng-and-li-auto-move-calm-fears-7-ev-reads": {
   "at": "2026-12-23T07:56:48Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.scmp.com/business/china-evs/article/3379234/xiaomi-invests-nearly-us100-million-calb-chinas-ev-battery-makers-challenge-catl": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 1,
   "v": 3
  },
@@ -221474,6 +223233,11 @@
   "ok": 1,
   "v": 3
  },
+ "text:https://www.scmp.com/economy/china-economy/article/3379202/effort-woo-super-individuals-shanghai-offers-token-credits-solo-ai-founders": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
  "text:https://www.scmp.com/economy/economic-indicators/article/3373871/chinas-imports-outpace-exports-october-beijing-seeks-address-imbalance": {
   "at": "2026-11-10T03:51:09Z",
   "ok": 0,
@@ -221633,6 +223397,11 @@
   "ok": 0,
   "v": 3
  },
+ "text:https://www.scmp.com/lifestyle/100-top-tables/article/3379200/how-dohas-chinese-dining-evolved-neighbourhood-staples-michelin-backed-fine-dining": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
  "text:https://www.scmp.com/lifestyle/article/3377101/jacky-liang-murder-shows-model-minority-myth-has-done-nothing-fuel-us-anti-asian-hate": {
   "at": "2026-12-07T10:35:38Z",
   "ok": 1,
@@ -221705,6 +223474,11 @@
  },
  "text:https://www.scmp.com/lifestyle/arts/article/3378800/photos-changing-china-hong-kong-photographer-alfred-ko-his-40-year-journey": {
   "at": "2026-12-21T23:50:59Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.scmp.com/lifestyle/arts/article/3379231/5-best-things-do-hong-kong-holiday-weekend-december-25-27": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 1,
   "v": 3
  },
@@ -223519,6 +225293,11 @@
   "ok": 1,
   "v": 3
  },
+ "text:https://www.scmp.com/news/china/diplomacy/article/3379240/beijing-launches-maritime-operation-east-taiwan-over-japan-philippines-boundary-talks": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
  "text:https://www.scmp.com/news/china/military/article/3373649/trumps-war-secretary-hegseth-and-pacific-command-chief-paparo-may-soon-visit-china": {
   "at": "2026-11-07T21:06:55Z",
   "ok": 1,
@@ -223742,6 +225521,11 @@
  "text:https://www.scmp.com/news/china/military/article/3379145/chinese-soldier-demoted-and-discharged-sharing-military-photos-social-media": {
   "at": "2026-12-23T15:21:20Z",
   "ok": 1,
+  "v": 3
+ },
+ "text:https://www.scmp.com/news/china/military/article/3379248/bangladesh-buy-j-10ce-fighters-boost-chinese-military-aircraft-exports": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
   "v": 3
  },
  "text:https://www.scmp.com/news/china/politics/article/3372865/could-taipeis-unexpectedly-tight-mayoral-race-add-cross-strait-tensions": {
@@ -224935,6 +226719,16 @@
   "ok": 1,
   "v": 3
  },
+ "text:https://www.scmp.com/news/hong-kong/law-and-crime/article/3379236/data-breach-logistics-firm-serving-ikea-led-scams-over-16000-customers-affected": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.scmp.com/news/hong-kong/law-and-crime/article/3379241/hong-kong-customs-seizes-hk23-million-illegal-weight-loss-jabs-arrests-7": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
  "text:https://www.scmp.com/news/hong-kong/politics/article/3372905/former-apple-daily-publisher-joins-mainland-china-tour-rehabilitated-offenders": {
   "at": "2026-11-01T16:33:53Z",
   "ok": 1
@@ -225412,6 +227206,21 @@
  },
  "text:https://www.scmp.com/news/hong-kong/society/article/3379166/christmas-spirit-endures-historic-hong-kong-hillside-chapel-enters-new-chapter": {
   "at": "2026-12-24T01:59:57Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.scmp.com/news/hong-kong/society/article/3379220/chilly-weekend-after-christmas-expected-hong-kong": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.scmp.com/news/hong-kong/society/article/3379222/hong-kong-jockey-club-takes-2-horses-exceptional-basis-after-riding-school-closes": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.scmp.com/news/hong-kong/society/article/3379230/christmas-best-time-hong-kong-visitors-revel-citys-festive-vibes": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 1,
   "v": 3
  },
@@ -225913,6 +227722,11 @@
  },
  "text:https://www.scmp.com/news/world/americas/article/3379175/brazil-police-say-they-foiled-attack-plot-lulas-swearing": {
   "at": "2026-12-23T20:57:05Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 1,
   "v": 3
  },
@@ -228132,6 +229946,11 @@
   "ok": 0,
   "v": 3
  },
+ "text:https://www.scmp.com/sport/golf/article/3379214/tiger-woods-plans-use-one-time-money-list-exemption-play-more-events-2027-tour": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
  "text:https://www.scmp.com/sport/hong-kong/article/3372892/hong-kongs-coleman-wong-loses-seoul-open-second-straight-challenger-final-defeat": {
   "at": "2026-11-01T13:35:11Z",
   "ok": 1
@@ -228871,6 +230690,11 @@
   "ok": 1,
   "v": 3
  },
+ "text:https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
  "text:https://www.scmp.com/weather/article/3378587/hong-kong-temperature-plunge-10-degrees-monday-cold-front-hits": {
   "at": "2026-12-18T07:24:03Z",
   "ok": 1,
@@ -229012,6 +230836,11 @@
  },
  "text:https://www.scmp.com/week-asia/economics/article/3379074/indonesia-chases-manufacturing-rival-vietnam-new-eu-trade-deal": {
   "at": "2026-12-23T07:56:48Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.scmp.com/week-asia/economics/article/3379187/no-sambal-no-life-indonesias-eateries-face-heat-soaring-chilli-prices": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 1,
   "v": 3
  },
@@ -229296,6 +231125,16 @@
  },
  "text:https://www.scmp.com/week-asia/people/article/3378578/saved-birth-denied-family-japans-infant-care-subsidies-draw-fire": {
   "at": "2026-12-20T07:12:18Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.scmp.com/week-asia/people/article/3379235/south-koreas-sk-chairman-pay-ex-wife-us706-million-divorce-century": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.scmp.com/week-asia/people/article/3379250/my-reward-thai-police-arrest-charity-influencer-over-fraud-fund-misuse": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 1,
   "v": 3
  },
@@ -229954,6 +231793,11 @@
   "ok": 1,
   "v": 3
  },
+ "text:https://www.theguardian.com/australia-news/2026/dec/24/anthony-albanese-and-angus-taylor-acknowledge-cost-of-living-pressures-in-christmas-messages": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
  "text:https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire": {
   "at": "2026-12-24T01:59:57Z",
   "ok": 1,
@@ -229961,6 +231805,11 @@
  },
  "text:https://www.theguardian.com/australia-news/2026/dec/24/australians-on-jobseeker-long-term-anglicare": {
   "at": "2026-12-23T15:21:20Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 1,
   "v": 3
  },
@@ -230888,6 +232737,21 @@
   "ok": 1,
   "v": 3
  },
+ "text:https://www.theguardian.com/business/2026/dec/24/endocrine-disrupting-chemicals-infertility-cancer-brain-damage-children-un-report": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
  "text:https://www.theguardian.com/business/2026/nov/01/binance-losses-covered-hack-fbi-north-korea-cryptocurrency": {
   "at": "2026-11-01T07:35:50Z",
   "ok": 1
@@ -231746,8 +233610,23 @@
   "ok": 1,
   "v": 3
  },
+ "text:https://www.theguardian.com/commentisfree/2026/dec/24/harry-potter-hbo-jk-rowling-world-gender-politics": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
  "text:https://www.theguardian.com/commentisfree/2026/dec/24/in-an-age-of-endless-scrolling-test-cricket-seems-out-of-step-with-the-times-but-there-is-an-understated-beauty-in-its-languid-pace": {
   "at": "2026-12-23T15:21:20Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.theguardian.com/commentisfree/2026/dec/24/sound-light-sensory-experience-looking-forward-2027-art-exhibit-new-year": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.theguardian.com/commentisfree/2026/dec/24/the-best-year-umm-kulthum-cairo-1959": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 1,
   "v": 3
  },
@@ -234119,6 +235998,11 @@
   "ok": 1,
   "v": 3
  },
+ "text:https://www.theguardian.com/news/audio/2026/dec/24/how-the-guardian-reported-2026-podcast": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
  "text:https://www.theguardian.com/news/audio/2026/nov/06/the-crimes-of-russell-brand-podcast": {
   "at": "2026-11-07T12:53:13Z",
   "ok": 1,
@@ -236164,6 +238048,16 @@
  },
  "text:https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market": {
   "at": "2026-12-23T15:21:20Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 1,
   "v": 3
  },
@@ -238626,6 +240520,11 @@
   "ok": 1,
   "v": 3
  },
+ "text:https://www.theguardian.com/us-news/2026/dec/24/callum-oakes-interview-ice-deportation": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
  "text:https://www.theguardian.com/us-news/2026/nov/01/abdul-el-sayed-haley-stevens-michigan-senate": {
   "at": "2026-11-01T21:29:04Z",
   "ok": 1
@@ -241041,6 +242940,21 @@
  },
  "text:https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial": {
   "at": "2026-12-23T20:57:05Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 1,
   "v": 3
  },
@@ -246977,6 +248891,11 @@
   "ok": 1,
   "v": 3
  },
+ "text:https://www.washingtonpost.com/politics/2026/12/23/house-democrats-tap-high-powered-lawyer-brink-trump-probes/": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 1,
+  "v": 3
+ },
  "text:https://www.washingtonpost.com/politics/2026/12/23/trump-administration-extends-china-trade-truce/": {
   "at": "2026-12-24T01:59:57Z",
   "ok": 1,
@@ -251280,6 +253199,11 @@
   "ok": 0,
   "v": 3
  },
+ "text:https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7": {
+  "at": "2026-12-24T08:19:53Z",
+  "ok": 0,
+  "v": 3
+ },
  "text:https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9": {
   "at": "2026-12-07T10:35:38Z",
   "ok": 0,
@@ -254968,6 +256892,11 @@
  },
  "text:https://www.zaobao.com.sg/en/news/singapore/redants-scrapped-cars-still-need-oversight": {
   "at": "2026-12-07T10:35:38Z",
+  "ok": 1,
+  "v": 3
+ },
+ "text:https://www.zaobao.com.sg/en/news/singapore/redants-trust-keeps-singapores-reputation-shining": {
+  "at": "2026-12-24T08:19:53Z",
   "ok": 1,
   "v": 3
  },
